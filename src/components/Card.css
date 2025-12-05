@@ -1,0 +1,113 @@
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background-color: #494949;
+  transition: box-shadow 0.3s ease;
+  width: 100%;
+  max-width: 400px;
+  margin: 16px;
+}
+
+.card:hover {
+  box-shadow: 0 4px 8px white;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.card-info h2 {
+  margin: 0;
+  font-size: 1.2em;
+}
+
+.card img {
+  border-radius: 50%;
+}
+
+#likes {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-footer p {
+  margin: 0;
+  color: #aaa;
+}
+
+.button-group {
+  display: flex;
+  gap: 8px;
+}
+
+.card button {
+  background-color: #5a5a5a;
+  border: 1px solid #777;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* .card button:hover:not(:disabled) {
+  background-color: #6a6a6a;
+  border-color: #999;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.2);
+}
+
+.card button:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 1px 4px rgba(255, 255, 255, 0.1);
+} */
+
+.card .dislike-btn:disabled {
+  background-color: #3a3a3a;
+  border-color: #555;
+  cursor: not-allowed;
+  opacity: 0.5;
+  transform: none;
+  box-shadow: none;
+}
+
+.like-btn:disabled {
+  background-color: red;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.like-btn:hover:not(:disabled) {
+  background-color: #ff6b6b;
+  border-color: #ff5252;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.2);
+}
+
+.dislike-btn:hover:not(:disabled) {
+  background-color: #4a4a4a;
+  border-color: #666;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.2);
+}
